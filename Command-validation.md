@@ -14,7 +14,7 @@ var Patterns = {
             'help': /^HELP$/
         },
         'ARTICLE': {
-            //ARTICLE <i.am.not.there@example.com>
+            //ARTICLE 12345
             'article': /^(ARTICLE) ([0-9]+)$/
         },
         'MODE': {
@@ -24,4 +24,4 @@ var Patterns = {
     }
 }
 ```
-The parser looks if the text exists, if not send a response that the command is invalid. It then loops through the subitems. If it does not match it will return syntax invalid, but if it matches you get a Objects of the regex match for further use.
+The parser looks if the text exists, if not send a response that the command is invalid. It then loops through the subitems. If it does not match it will return syntax invalid, but if it matches you get a Objects of the regex match for further use. Keep a valid command example there for showing what the regex matches.
